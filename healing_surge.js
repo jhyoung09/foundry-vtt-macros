@@ -1,5 +1,6 @@
 // Healing Surge (D&D5e) — spend Hit Dice to heal
 // Select a token, run macro. Works in Foundry VTT with the D&D5e system.
+// Version 0.0 -- 2025 11 07
 
 const tokenDoc = canvas.tokens.controlled[0];
 if (!tokenDoc) return ui.notifications.warn("Select a token first.");
